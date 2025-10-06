@@ -1,0 +1,47 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("./weather\ back.webp") center/cover no-repeat;
+  padding-top: 50px;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+
+.weather-container {
+  width: 90%;
+  max-width: 600px;
+}
+
+.btn-custom {
+  background-color: rgb(41, 128, 185);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: rgb(31, 97, 141);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hide {
+  display: none;
+}
+
